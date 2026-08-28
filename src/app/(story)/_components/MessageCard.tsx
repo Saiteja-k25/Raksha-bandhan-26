@@ -1,0 +1,42 @@
+'use client';
+
+import type { Story } from '../_data/story';
+import { RevealGroup, RevealItem } from './Reveal';
+
+/**
+ * One card, one thought. Ink on aged ivory so the copy is read,
+ * not decoded off a photograph.
+ */
+export function MessageCard({ message }: { message: Story['message'] }) {
+  return (
+    <section aria-labelledby="message-heading" className="px-6 sm:px-10">
+      <RevealGroup
+        as="div"
+        stagger={0.1}
+        className="bg-[#ece1cd] px-7 py-10 text-ink shadow-[0_26px_60px_-28px_rgba(0,0,0,0.9)] sm:px-10 sm:py-12"
+      >
+        <RevealItem as="p" className="font-sans text-[0.66rem] tracking-[0.3em] text-[#8a6a34] uppercase">
+          {message.heading}
+        </RevealItem>
+
+        <RevealItem as="div">
+          <span aria-hidden className="mt-6 block h-px w-10 bg-[#b9873f]/60" />
+        </RevealItem>
+
+        <RevealItem as="div">
+          <h2 id="message-heading" className="mt-6 font-sans text-[0.95rem] leading-relaxed text-[#5b4a3c]">
+            {message.ritual}
+          </h2>
+        </RevealItem>
+
+        <RevealItem as="p" className="mt-4 max-w-[22ch] text-balance font-serif text-[clamp(1.6rem,7vw,2.1rem)] leading-[1.15] text-[#241a1b]">
+          {message.promise}
+        </RevealItem>
+
+        <RevealItem as="p" className="mt-8 font-sans text-[0.8rem] tracking-[0.14em] text-[#8a6a34] uppercase">
+          {message.signoff}
+        </RevealItem>
+      </RevealGroup>
+    </section>
+  );
+}

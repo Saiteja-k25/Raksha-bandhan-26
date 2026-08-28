@@ -1,0 +1,77 @@
+@import 'tailwindcss';
+
+@theme {
+  /* Aged ivory, brass, plum, indigo, marigold. */
+  --color-ink: #150e0f;
+  --color-ink-raised: #211618;
+  --color-ivory: #f1e7d6;
+  --color-ivory-soft: #d9cdb9;
+  --color-ivory-faint: #a3948097;
+  --color-brass: #b9873f;
+  --color-brass-bright: #d8a961;
+  --color-plum: #5a2740;
+  --color-indigo: #2a3557;
+  --color-marigold: #d9822b;
+
+  --font-serif: var(--font-display), ui-serif, Georgia, 'Times New Roman', serif;
+  --font-sans: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+
+  --ease-story: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background-color: var(--color-ink);
+  color: var(--color-ivory);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+}
+
+/* The room the story sits in: warm low light, no flat black. */
+.story-room {
+  background-image:
+    radial-gradient(120% 60% at 50% 0%, #33212288 0%, transparent 60%),
+    radial-gradient(100% 50% at 50% 100%, #2a355740 0%, transparent 65%);
+}
+
+/* A quiet paper grain, kept far below the copy. */
+.grain::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.16;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='0.5'/%3E%3C/svg%3E");
+}
+
+::selection {
+  background: var(--color-brass);
+  color: var(--color-ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-brass);
+  outline-offset: 4px;
+  border-radius: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  /* Final state, straight away: nothing travels, nothing waits to fade in. */
+  [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
