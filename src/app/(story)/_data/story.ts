@@ -132,7 +132,7 @@ export const story: Story = {
     },
     beforeMessage: {
       eyebrow: 'and every year',
-      line: 'The thali, the diya, the roli, the rice.',
+      line: 'I hope our bond only grows stronger.',
     },
   },
 
