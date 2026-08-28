@@ -35,6 +35,12 @@ export function MessageCard({ message }: { message: Story['message'] }) {
           {message.promise}
         </RevealItem>
 
+        {message.afterword ? (
+          <RevealItem as="p" className="mt-4 font-serif text-[1.05rem] leading-relaxed text-[#6d5a4b] italic">
+            {message.afterword}
+          </RevealItem>
+        ) : null}
+
         <RevealItem as="p" className="mt-8 font-sans text-[0.8rem] tracking-[0.14em] text-[#8a6a34] uppercase">
           {message.signoff}
         </RevealItem>

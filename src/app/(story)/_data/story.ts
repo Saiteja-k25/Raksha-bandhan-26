@@ -89,6 +89,8 @@ export type Story = {
     ritual: string;
     /** The promise underneath it. Short enough to read in one glance. */
     promise: string;
+    /** Optional last beat under the promise. Keep it very short. */
+    afterword?: string;
     signoff: string;
   };
 
@@ -177,8 +179,9 @@ export const story: Story = {
   },
 
   message: {
-    ritual: 'The rakhi is tied.',
-    promise: 'The promise stays.',
+    ritual: 'No thali this year, and no thread.',
+    promise: 'The bond never needed either.',
+    afterword: 'And it never will.',
     signoff: '— Tikku',
   },
 
