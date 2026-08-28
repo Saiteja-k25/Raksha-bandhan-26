@@ -127,8 +127,8 @@ export const story: Story = {
 
   interludes: {
     afterHero: {
-      eyebrow: 'for our rides home',
-      line: 'Every road still leads back to the same house.',
+      eyebrow: 'no longer cousins',
+      line: 'Somewhere on that road, you both became my sisters.',
     },
     beforeMessage: {
       eyebrow: 'and every year',
