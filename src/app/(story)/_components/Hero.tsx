@@ -26,7 +26,7 @@ export function Hero({ hero, entranceDelay = 0 }: HeroProps) {
       */}
       <div
         aria-hidden
-        className="absolute inset-x-0 top-0 h-[64%] bg-gradient-to-b from-ink/94 via-ink/62 to-transparent"
+        className="absolute inset-x-0 top-0 h-[74%] bg-gradient-to-b from-ink/95 via-ink/70 to-transparent"
       />
       <div
         aria-hidden
@@ -44,15 +44,15 @@ export function Hero({ hero, entranceDelay = 0 }: HeroProps) {
         </RevealItem>
 
         <RevealItem as="div">
-          <h1 className="mt-4 font-serif text-[clamp(2.4rem,11vw,3.4rem)] leading-[0.98] tracking-[-0.01em] text-ivory">
+          <h1 className="mt-4 max-w-[13ch] text-balance font-serif text-[clamp(2.05rem,9.4vw,2.9rem)] leading-[1.02] tracking-[-0.01em] text-ivory">
             {hero.title}
           </h1>
         </RevealItem>
 
         <RevealItem as="div">
-          <div className="mt-7 max-w-[32ch] space-y-2">
+          <div className="mt-6 max-w-[34ch] space-y-2.5">
             {hero.lines.map((line) => (
-              <p key={line} className="text-balance font-sans text-[0.95rem] leading-relaxed text-ivory-soft">
+              <p key={line} className="text-balance font-sans text-[0.92rem] leading-[1.6] text-ivory-soft">
                 {line}
               </p>
             ))}

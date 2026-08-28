@@ -138,11 +138,11 @@ export const story: Story = {
 
   hero: {
     eyebrow: 'For Nimmu & Arpita',
-    title: 'Raksha Bandhan',
+    title: 'Happyyy Raksha Bandhann',
     lines: [
-      'We were cousins first, nothing more.',
-      'Then came the car, and me teaching you to drive.',
-      'By the time you drove alone, you were my sister.',
+      'Happy Raksha Bandhan, Nimmu.',
+      'Of all our memories, the one I keep is teaching you to drive — the first car you ever drove, with no driving school in sight.',
+      'May this bond never end, and may every year come back full of laughter, love and memories.',
     ],
     background: {
       src: '/memories/garden-2025.jpeg',
