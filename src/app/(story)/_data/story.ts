@@ -138,9 +138,9 @@ export const story: Story = {
     eyebrow: 'For Nimmu & Arpita',
     title: 'Raksha Bandhan',
     lines: [
-      'The first time we met, I taught you to drive.',
-      'Our car, first gear, both of us faking calm.',
-      'That was the whole driving school. It still is.',
+      'We were cousins first, nothing more.',
+      'Then came the car, and me teaching you to drive.',
+      'By the time you drove alone, you were my sister.',
     ],
     background: {
       src: '/memories/garden-2025.jpeg',

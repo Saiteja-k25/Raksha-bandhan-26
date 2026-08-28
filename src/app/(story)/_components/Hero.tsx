@@ -52,7 +52,7 @@ export function Hero({ hero, entranceDelay = 0 }: HeroProps) {
         <RevealItem as="div">
           <div className="mt-7 max-w-[32ch] space-y-2">
             {hero.lines.map((line) => (
-              <p key={line} className="font-sans text-[0.95rem] leading-relaxed text-ivory-soft">
+              <p key={line} className="text-balance font-sans text-[0.95rem] leading-relaxed text-ivory-soft">
                 {line}
               </p>
             ))}
