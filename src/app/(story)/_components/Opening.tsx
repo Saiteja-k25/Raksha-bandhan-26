@@ -56,7 +56,7 @@ export function Opening({ envelope }: { envelope: Story["envelope"] }) {
         type="button"
         onClick={open}
         aria-label={`${envelope.greeting} ${envelope.title} ${envelope.year} — open the card`}
-        className="relative aspect-[5/8] w-[min(76vw,286px)] bg-[#ece1cd] text-ink shadow-[0_34px_70px_-30px_rgba(0,0,0,0.95)]"
+        className="relative aspect-[5/8] w-[min(88vw,360px,47svh)] bg-[#ece1cd] text-ink shadow-[0_34px_70px_-30px_rgba(0,0,0,0.95)]"
         initial={{ opacity: 0, y: 16 }}
         animate={
           opening
@@ -88,17 +88,17 @@ export function Opening({ envelope }: { envelope: Story["envelope"] }) {
           />
         </svg>
 
-        <span className="absolute inset-x-0 top-[11%] flex flex-col items-center gap-1 px-5">
-          <span className="font-sans text-[0.6rem] tracking-[0.26em] text-[#8a6a34] uppercase">
+        <span className="absolute inset-x-0 top-[10%] flex flex-col items-center gap-1 px-6">
+          <span className="font-sans text-[0.7rem] tracking-[0.24em] text-[#8a6a34] uppercase">
             {envelope.to}
           </span>
-          <span className="mt-2 font-serif text-[1.15rem] leading-none text-[#5a2740] italic">
+          <span className="mt-3 font-serif text-[1.45rem] leading-none text-[#5a2740] italic">
             {envelope.greeting}
           </span>
-          <span className="font-serif text-[clamp(1.5rem,7vw,1.9rem)] leading-[1.08] text-[#5a2740]">
+          <span className="mt-1 font-serif text-[clamp(1.85rem,8.6vw,2.3rem)] leading-[1.06] text-[#5a2740]">
             {envelope.title}
           </span>
-          <span className="mt-1.5 font-sans text-[0.62rem] tracking-[0.34em] text-[#8a6a34]">
+          <span className="mt-2.5 font-sans text-[0.72rem] tracking-[0.36em] text-[#8a6a34]">
             {envelope.year}
           </span>
         </span>
@@ -110,11 +110,11 @@ export function Opening({ envelope }: { envelope: Story["envelope"] }) {
           }
           transition={{ duration: dur(0.34), ease: EASE }}
         >
-          <WaxSeal size={104} />
+          <WaxSeal size={124} />
         </motion.span>
 
         <motion.span
-          className="absolute inset-x-0 bottom-[7%] font-sans text-[0.68rem] tracking-[0.22em] text-[#7a6552] lowercase"
+          className="absolute inset-x-0 bottom-[7%] font-sans text-[0.8rem] tracking-[0.22em] text-[#7a6552] lowercase"
           animate={{ opacity: opening ? 0 : 1 }}
           transition={{ duration: dur(0.25), ease: EASE }}
         >
