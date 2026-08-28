@@ -26,7 +26,7 @@ export function MessageCard({ message }: { message: Story['message'] }) {
         </RevealItem>
 
         <RevealItem as="div">
-          <h2 id="message-heading" className="mt-6 font-serif text-[1.05rem] leading-relaxed text-[#6d5a4b]">
+          <h2 id="message-heading" className="mt-6 text-balance font-serif text-[1.05rem] leading-relaxed text-[#6d5a4b]">
             {message.ritual}
           </h2>
         </RevealItem>
@@ -36,7 +36,7 @@ export function MessageCard({ message }: { message: Story['message'] }) {
         </RevealItem>
 
         {message.afterword ? (
-          <RevealItem as="p" className="mt-4 font-serif text-[1.05rem] leading-relaxed text-[#6d5a4b] italic">
+          <RevealItem as="p" className="mt-4 text-balance font-serif text-[1.05rem] leading-relaxed text-[#6d5a4b] italic">
             {message.afterword}
           </RevealItem>
         ) : null}

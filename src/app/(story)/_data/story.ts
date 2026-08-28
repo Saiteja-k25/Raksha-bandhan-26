@@ -179,9 +179,10 @@ export const story: Story = {
   },
 
   message: {
-    ritual: 'No thali this year, and no thread.',
-    promise: 'The bond never needed either.',
-    afterword: 'And it never will.',
+    heading: 'Eternal',
+    ritual: 'A year apart, and not one thing is different.',
+    promise: 'Some knots do not need tying.',
+    afterword: 'Ours never did.',
     signoff: '— Tikku',
   },
 
