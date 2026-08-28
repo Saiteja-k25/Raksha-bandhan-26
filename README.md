@@ -1,64 +1,60 @@
-# Raksha Bandhan 2026 — a private story page
+# Raksha Bandhan 2026
 
-A single-page memory site for Nimmu and Arpita, from Tikku.
-Next.js App Router, TypeScript, Tailwind CSS, Motion.
+> **Some knots do not need tying. Ours never did.**
 
-```bash
-npm install
-npm run dev
-```
+A virtual Raksha Bandhan gift, from a brother to his two elder sisters — Nimmu and Arpita.
 
-Then open http://localhost:3000
+Not a product, not a template, nothing for sale. One page, three real photographs,
+and a single brass thread that runs from the first screen to the last. Made and
+crafted with love, and a fair amount of emotion.
 
-## Changing anything
+Some years the thali comes out and the rakhi gets tied. Some years it doesn't.
+This page exists for the second kind of year.
 
-Everything a family member would want to change lives in one file:
+---
 
-**`src/app/(story)/_data/story.ts`**
+## What's inside
 
-| Field | What it controls |
+**A wax-sealed envelope.** Nothing opens on its own — you tap the seal to come in.
+
+**A thread that never breaks.** It enters every section at the top, leaves at the
+bottom, and holds small paper notes along the way. At the very end it comes down
+into the flame of a lit diya.
+
+**Three photographs, each used once.** A garden, a rakhi being tied, and everyone
+standing in the road outside the house.
+
+**One promise, on aged ivory.** Short enough to read in a single glance.
+
+> *No distance changes home.*
+
+---
+
+## Built with
+
+| | |
 | --- | --- |
-| `occasion` | The name of the day, used in the page title |
-| `sender` | Who the page is from |
-| `recipients` | Who it is for — used in the page title |
-| `envelope` | The sealed card the reader taps to come in: `to`, `greeting`, `title`, `year`, `hint` |
-| `interludes` | Short notes hung on the thread between chapters (`afterHero`, `beforeMessage`). Delete one to skip it |
-| `hero.eyebrow` / `hero.title` | The small line and the big title |
-| `hero.lines` | The two or three memory lines under the title |
-| `hero.background` | The photograph behind the title |
-| `gallery.eyebrow` / `gallery.heading` | The small line and heading above the photographs |
-| `gallery.memories[]` | Each framed photo: `label`, `caption`, `photo`, optional `note` |
-| `message.heading` / `ritual` / `promise` / `signoff` | The ivory message card |
-| `finale.line` / `footnote` | The closing line. Add an optional `finale.photo` if you get a group photograph |
-| `share.label` / `title` / `text` | The discreet share link at the very bottom |
+| **Framework** | Next.js 16 — App Router, fully static |
+| **Language** | TypeScript |
+| **Styling** | Tailwind CSS v4 |
+| **Motion** | Motion — transform and opacity only, one easing curve throughout |
+| **Type** | Fraunces + Inter, self-hosted via `next/font` |
+| **Artwork** | The wax seal, the thread and the diya are hand-drawn SVG — no stock art, no generated imagery |
 
-## Adding photographs
+Mobile is the source of truth: built and tested at 360, 390 and 430 pixels wide,
+then allowed to settle into a readable column on a desktop. Every photograph
+carries real alt text, every control is reachable by keyboard, and anyone who
+prefers reduced motion sees the whole story with nothing moving at all.
 
-1. Drop the file into `public/memories/`.
-2. Point a `photo.src` at it, e.g. `/memories/car-1998.jpeg`.
-3. Write a real sentence for `alt` — it is read aloud to anyone who cannot see it.
-4. If a face gets cropped, nudge `objectPosition`. `'50% 40%'` means centred
-   horizontally and slightly above the middle; raise the second number to keep
-   more of the bottom of the photo.
+---
 
-Adding a memory is one new entry in `gallery.memories` — two to four reads best.
-Use each photograph once; a repeat is obvious on a page this short.
+## A note on privacy
 
-## Photographs, once each
+The page is marked `noindex`. It was never meant to be found — only sent.
 
-There are three photographs and each appears exactly once — the garden behind
-the title, Nimmu tying the rakhi, and Arpita outside with everyone. Nothing is
-reused. If you add a fourth, the natural place is `finale.photo`, which the
-finale renders only when it is there.
+Every word, name, photograph and line lives in one file:
+[`src/app/(story)/_data/story.ts`](src/app/(story)/_data/story.ts)
 
-## The way in
+---
 
-The page opens on a sealed envelope. Nothing happens until the reader taps it —
-the whole card is one button, so a tap, Enter or Space all work. Change what it
-says in `envelope`; it is the only thing that gates the story.
-
-## Notes
-
-- The page is marked `noindex` — it is a private gift, not a public page.
-- Motion is transform and opacity only, and readers with reduced motion
-  turned on see the final state of every section immediately.
+*Made for Nimmu and Arpita. Wherever the three of us end up.*
