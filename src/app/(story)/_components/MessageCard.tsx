@@ -15,16 +15,18 @@ export function MessageCard({ message }: { message: Story['message'] }) {
         stagger={0.1}
         className="bg-[#ece1cd] px-7 py-10 text-ink shadow-[0_26px_60px_-28px_rgba(0,0,0,0.9)] sm:px-10 sm:py-12"
       >
-        <RevealItem as="p" className="font-sans text-[0.66rem] tracking-[0.3em] text-[#8a6a34] uppercase">
-          {message.heading}
+        {message.heading ? (
+          <RevealItem as="p" className="font-sans text-[0.66rem] tracking-[0.3em] text-[#8a6a34] uppercase">
+            {message.heading}
+          </RevealItem>
+        ) : null}
+
+        <RevealItem as="div">
+          <span aria-hidden className={`block h-px w-10 bg-[#b9873f]/60 ${message.heading ? 'mt-6' : ''}`} />
         </RevealItem>
 
         <RevealItem as="div">
-          <span aria-hidden className="mt-6 block h-px w-10 bg-[#b9873f]/60" />
-        </RevealItem>
-
-        <RevealItem as="div">
-          <h2 id="message-heading" className="mt-6 font-sans text-[0.95rem] leading-relaxed text-[#5b4a3c]">
+          <h2 id="message-heading" className="mt-6 font-serif text-[1.05rem] leading-relaxed text-[#6d5a4b]">
             {message.ritual}
           </h2>
         </RevealItem>

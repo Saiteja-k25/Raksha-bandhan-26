@@ -83,7 +83,8 @@ export type Story = {
   };
 
   message: {
-    heading: string;
+    /** Optional small line above. Leave it out for a quieter card. */
+    heading?: string;
     /** The ritual, in one plain line. */
     ritual: string;
     /** The promise underneath it. Short enough to read in one glance. */
@@ -125,11 +126,11 @@ export const story: Story = {
   interludes: {
     afterHero: {
       eyebrow: 'for our rides home',
-      line: 'Every drive still ends at the same house.',
+      line: 'Every road still leads back to the same house.',
     },
     beforeMessage: {
-      eyebrow: 'still true',
-      line: 'You both still tell me how to park.',
+      eyebrow: 'and every year',
+      line: 'The thali, the diya, the roli, the rice.',
     },
   },
 
@@ -150,7 +151,7 @@ export const story: Story = {
 
   gallery: {
     eyebrow: 'Last year',
-    heading: 'Both of you',
+    heading: 'Both my didis',
     memories: [
       {
         label: 'Nimmu',
@@ -160,7 +161,7 @@ export const story: Story = {
           alt: 'Nimmu leaning down to tie a rakhi onto Tikku’s wrist in the hallway of the family home, both of them looking at the thread.',
           objectPosition: '55% 40%',
         },
-        note: 'You always tied it too tight and then argued that it was fine.',
+        note: 'Same thread, same wrist, every year.',
       },
       {
         label: 'Arpita',
@@ -170,15 +171,14 @@ export const story: Story = {
           alt: 'Arpita standing arm in arm with Tikku and two cousins on the road outside the house, a car parked behind them.',
           objectPosition: '50% 46%',
         },
-        note: 'All four of us, still standing in the middle of the road for one photo.',
+        note: 'Outside the house, all of us in one frame.',
       },
     ],
   },
 
   message: {
-    heading: 'The promise part',
-    ritual: 'The thali comes out, the diya is lit, the thread goes on.',
-    promise: 'Call me first. I will work the rest out on the way.',
+    ritual: 'The rakhi is tied.',
+    promise: 'The promise stays.',
     signoff: '— Tikku',
   },
 
